@@ -21,7 +21,6 @@ data:extend { {
     energy_required = 4,
     ingredients = {
         { type = "fluid", name = "water", amount = 80, fluidbox_index = 0, optional_fluidbox_indexes = { 1 } },
-        { type = "item",  name = "pipe",  amount = 1 },
     },
     results = {
         { type = "fluid", name = "maraxsis-supercritical-steam", amount = 80, temperature = 2000 },
