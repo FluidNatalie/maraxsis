@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.42.3
+Date: 2026-12-05
+  Bugfixes:
+    - Re-implemented asteroids in the orbit of Maraxsis, with big asteroids (like Aquilo) instead of medium asteroids (like Gleba)
+    - Updated the asteroid_spawn_definitions for Vulcanus and Fulgora connections to Maraxsis, using corrected asteroid ratios.
+---------------------------------------------------------------------------------------------------
 Version: 1.42.2
 Date: 2026-12-05
   Bugfixes:
