@@ -125,20 +125,6 @@ local function blacklist_via_tile_buildability_rule(entity, required_tile)
     table.insert(entity.tile_buildability_rules, {
         is_maraxsis_rule = true,
         area = slightly_shrink_collision_box(entity.collision_box),
-        required_tiles = {
-            -- there's no way to disable the "required_tiles" property. just throw all the layers and hope something collides
-            layers = {
-                object = true,
-                player = true,
-                ground_tile = true,
-                water_tile = true,
-                [maraxsis_coral_collision_mask] = true,
-                [maraxsis_dome_collision_mask] = true,
-                [maraxsis_lava_collision_mask] = true,
-                [maraxsis_trench_entrance_collision_mask] = true,
-                [maraxsis_underwater_collision_mask] = true,
-            }
-        },
         colliding_tiles = {layers = {[required_tile] = true}}
     })
 end
